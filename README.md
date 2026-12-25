@@ -43,3 +43,15 @@ This project analyses e-commerce transaction data to understand customer purchas
 B.Tech Computer Science & Engineering (Data Science)
 
 [GitHub Profile](https://github.com/rishabh670)
+
+## Power BI Dashboard
+
+### Page 1 — E-Commerce Overview
+![E-Commerce Overview](https://raw.githubusercontent.com/rishabh670/E-COMMERCE-CUSTOMER-BEHAVIOUR-ANALYSIS/main/Power%20BI/Screenshot%202026-12-25%20142508.png)
+
+### Page 2 — Customer Segmentation
+![Customer Segmentation](https://raw.githubusercontent.com/rishabh670/E-COMMERCE-CUSTOMER-BEHAVIOUR-ANALYSIS/main/Power%20BI/Screenshot%202026-12-25%20142531.png)
+
+### Page 3 — RFM Analysis
+![RFM Analysis](https://raw.githubusercontent.com/rishabh670/E-COMMERCE-CUSTOMER-BEHAVIOUR-ANALYSIS/main/Power%20BI/Screenshot%202026-12-25%20142548.png)
+
