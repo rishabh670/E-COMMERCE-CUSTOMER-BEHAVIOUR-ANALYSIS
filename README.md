@@ -27,22 +27,6 @@ This project analyses e-commerce transaction data to understand customer purchas
 - `Python/` – Data cleaning and analysis
 - `Power BI/` – Dashboard and visualisations
 
-## Key Findings
-- 4,338 unique customers were analysed.
-- The repeat purchase rate was 65.58%.
-- Transaction data was used to explore customer purchasing behaviour.
-
-## Business Recommendations
-- Develop customer retention strategies.
-- Identify high-value and repeat customers.
-- Use purchasing trends to improve marketing decisions.
-
-## Author
-**Rishabh Kumar**
-
-B.Tech Computer Science & Engineering (Data Science)
-
-[GitHub Profile](https://github.com/rishabh670)
 
 ## Power BI Dashboard
 
@@ -54,10 +38,6 @@ B.Tech Computer Science & Engineering (Data Science)
 
 ### Page 3 — RFM Analysis
 ![RFM Analysis](https://raw.githubusercontent.com/rishabh670/E-COMMERCE-CUSTOMER-BEHAVIOUR-ANALYSIS/main/Power%20BI/Screenshot%202026-12-25%20142548.png)
-# 🛒 E-Commerce Customer Behaviour Analysis
-
-An end-to-end data analytics project exploring e-commerce transactions, customer purchasing behaviour, revenue patterns and customer segmentation using Python, SQL and Power BI.
-
 
 
 ## 💡 Key Findings
@@ -75,8 +55,7 @@ An end-to-end data analytics project exploring e-commerce transactions, customer
 - Use customer purchasing patterns to improve marketing strategies.
 
 ## 📁 Repository Structure
-
-```text
+```
 E-COMMERCE-CUSTOMER-BEHAVIOUR-ANALYSIS/
 │
 ├── Dataset/
@@ -100,6 +79,14 @@ E-COMMERCE-CUSTOMER-BEHAVIOUR-ANALYSIS/
 
 **Rishabh Kumar**
 
+
+
 B.Tech — Computer Science & Engineering (Data Science)
 
+
+
 [GitHub Profile](https://github.com/rishabh670)
+
+
+
+
